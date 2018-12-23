@@ -21,5 +21,3 @@ It is asset. Contains only constant values.
 | Method| Args | |
 |------------------ | ------------------ | ------------------ |
 | Use |`ind` id, `Slot` from | Send use function to EventManager |
-| MaxStack | `uint` | Max count items in slot |
-
