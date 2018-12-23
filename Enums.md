@@ -23,5 +23,7 @@
 | Key |
 |-|
 | BROKEN |
-| BROKEN |
-| BROKEN |
+| NORMAL |
+| RARE |
+| EPIC_RARE |
+| FANTASTIC |
