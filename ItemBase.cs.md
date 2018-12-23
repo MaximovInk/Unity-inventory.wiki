@@ -2,7 +2,7 @@
 It is asset. Contains only constant values.
 
 ### Variables
-| Variable           | Type               |                    |
+| Variable | Type | |
 | ------------------ | ------------------ | ------------------ |
 | ID | `uint` | <del>useless </del> identificator item |
 | Sprite | `Sprite` | Icon |
@@ -14,3 +14,12 @@ It is asset. Contains only constant values.
 | MaxStack | `uint` | Max count items in slot |
 | MaxCondition | `uint` | Max condition of item |
 | UseFunctions | `List<UseFunction>` | Actions in tooltip |
+
+
+### Methods
+
+| Method| Args | |
+|------------------ | ------------------ | ------------------ |
+| Use |`ind` id, `Slot` from | Send use function to EventManager |
+| MaxStack | `uint` | Max count items in slot |
+
