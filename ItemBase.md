@@ -7,8 +7,8 @@ It is asset. Contains only constant values.
 | ID | `uint` | <del>useless </del> identificator item |
 | Sprite | `Sprite` | Icon |
 | DroppedSprite | `Sprite` | Icon in world |
-| Type | [`ITEM_TYPE`](Enums) | Now it useless |
-| Rarity | [`ITEM_RARITY`](Enums) | Rarity of item |
+| Type | [`ITEM_TYPE`](Enums#item_type) | Now it useless |
+| Rarity | [`ITEM_RARITY`](Enums#item_rarity) | Rarity of item |
 | Description | `string` | Description of item |
 | Weight | `float` | Item weight |
 | MaxStack | `uint` | Max count items in slot |
