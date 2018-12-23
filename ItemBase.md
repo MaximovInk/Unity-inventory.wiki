@@ -13,7 +13,7 @@ It is asset. Contains only constant values.
 | Weight | `float` | Item weight |
 | MaxStack | `uint` | Max count items in slot |
 | MaxCondition | `uint` | Max condition of item |
-| UseFunctions | `List<UseFunction>` | Actions in tooltip |
+| UseFunctions | `List<`[`UseFunction`](UseFunctions)`>` | Actions in tooltip |
 
 
 ### Methods
